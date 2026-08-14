@@ -1,33 +1,34 @@
-# Airline Flight Delay & Performance Dashboard (Tableau)
+# Data Analyst Portfolio — Yash Roy
 
-A cleaned, analysis-ready flight-delay dataset plus a full calculated-fields
-and dashboard build guide for Tableau Desktop / Tableau Public.
+Five self-contained projects, each built around a different core tool in the
+data analyst toolkit: Excel, Power BI, SQL, Tableau, and Python. Every project
+has its own dataset, code/formulas, and README with what it demonstrates and
+how to reproduce it.
 
-## Files
+| # | Project | Primary Tool | What it shows |
+|---|---|---|---|
+| 1 | [Retail Sales Dashboard](./01-Excel-Retail-Sales-Dashboard) | Excel | Formula-driven reporting (SUMIFS/SUMPRODUCT), KPI cards, native charts |
+| 2 | [HR Attrition Analysis](./02-PowerBI-HR-Attrition-Analysis) | Power BI | DAX measures, data modeling, attrition-driver storytelling |
+| 3 | [E-commerce Sales Analysis](./03-SQL-Ecommerce-Analysis) | SQL | Relational schema design, joins, window functions, RFM-style segmentation |
+| 4 | [Airline Delay Dashboard](./04-Tableau-Airline-Delay-Dashboard) | Tableau | Calculated fields, geo mapping, dashboard actions/filters |
+| 5 | [Customer Churn Prediction](./05-Python-Customer-Churn-Prediction) | Python | EDA, feature engineering, Logistic Regression + Random Forest, ROC-AUC evaluation |
 
-- `data/flight_delays.csv` — 6,000 flights across 6 airlines and 10 Indian
-  airports over one year, with delay minutes, cancellations, and delay reasons
-- `Calculated_Fields_and_Build_Guide.md` — every calculated field formula and
-  a page-by-page dashboard layout plan
-- `gen_data.py` — script that generated the data
+## How to use this on GitHub
 
-## Why no `.twbx` file
+1. Upload this whole folder as a repo (or one repo per project if you'd
+   rather they show up separately on your GitHub profile).
+2. Add screenshots of the Power BI report and Tableau dashboard once you've
+   built them locally (see each project's README) — visuals matter more than
+   code for these two on a portfolio page.
+3. Link each project from your resume/portfolio site with a one-line result
+   (e.g. "Built a churn model with 92% ROC-AUC identifying month-to-month
+   contracts as the top churn driver").
 
-Tableau's workbook format is authored in the Tableau Desktop application,
-which has no headless/scriptable authoring path — it can't be produced from
-a script in this environment. This repo gives you a ready-to-connect
-dataset and an exact build spec so you can put the workbook together in
-Tableau Desktop or Tableau Public in under an hour.
+## Note on the data
 
-## What it demonstrates
-
-- Calculated fields (LOD expressions, conditional buckets)
-- Geo mapping of routes
-- Dashboard actions/filters linking multiple sheets
-- KPI storytelling: On-Time Performance %, delay reasons, seasonal trend
-
-## Publishing
-
-Publish the finished workbook to **Tableau Public** and link it from your
-resume/portfolio — it's the strongest way to show Tableau skill without
-requiring the reviewer to install anything.
+All datasets are **synthetically generated** (see each project's `gen_data.py`)
+to keep this portfolio fully self-contained and reproducible without needing
+external downloads or API keys. The generation logic bakes in realistic
+correlations (e.g. month-to-month contracts and low tenure driving churn) so
+the analysis and charts tell a genuine, defensible story — call this out
+honestly if asked about it in an interview.
